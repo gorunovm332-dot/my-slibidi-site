@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetDelights - Магазин натуральных сладостей</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <i class="fas fa-candy-cane"></i>
+                    <span>Sweet<span class="logo-highlight">Delights</span></span>
+                </div>
+                
+                <nav class="nav">
+                    <a href="#"><i class="fas fa-home"></i> Главная</a>
+                    <a href="#"><i class="fas fa-gift"></i> Каталог</a>
+                    <a href="#"><i class="fas fa-star"></i> Хиты</a>
+                    <a href="#"><i class="fas fa-newspaper"></i> Новинки</a>
+                    <a href="#"><i class="fas fa-info-circle"></i> О нас</a>
+                    <a href="#"><i class="fas fa-phone-alt"></i> Контакты</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                    <div class="user-actions">
+                        <a href="#" class="user-btn"><i class="fas fa-user"></i></a>
+                        <a href="#" class="cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Натуральные сладости ручной работы</h1>
+                <p class="hero-subtitle">Мармелад, зефир, шоколад и другие вкусности без консервантов и искусственных красителей</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">В каталог <i class="fas fa-arrow-right"></i></a>
+                    <a href="#" class="btn btn-secondary">Смотреть акции</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">150+</span>
+                    <span class="stat-text">видов сладостей</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-text">натуральный состав</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24ч</span>
+                    <span class="stat-text">доставка по Москве</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Категории сладостей</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon" style="background-color: #ff6b8b;">
+                        <i class="fas fa-candy-cane"></i>
+                    </div>
+                    <h3>Мармелад</h3>
+                    <p>Фруктовый, жевательный, на натуральном соке</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon" style="background-color: #7bed9f;">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Зефир</h3>
+                    <p>Воздушный, ванильный, шоколадный</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon" style="background-color: #ffa502;">
+                        <i class="fas fa-cookie"></i>
+                    </div>
+                    <h3>Печенье</h3>
+                    <p>Овсяное, шоколадное, с орехами</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon" style="background-color: #70a1ff;">
+                        <i class="fas fa-chocolate-bar"></i>
+                    </div>
+                    <h3>Шоколад</h3>
+                    <p>Молочный, горький, с начинкой</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные товары -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Хиты продаж</h2>
+                <a href="#" class="view-all">Все товары <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Хит</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/ffcccc/333333?text=Мармелад+фруктовый" alt="Фруктовый мармелад">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Мармелад "Фруктовый микс"</h3>
+                        <p class="product-desc">Натуральный сок, без красителей, 200г</p>
+                        <div class="product-price">
+                            <span class="current-price">450 ₽</span>
+                            <span class="old-price">550 ₽</span>
+                        </div>
+                        <button class="add-to-cart" data-id="1">
+                            <i class="fas fa-cart-plus"></i> В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <div class="product-badge new">Новинка</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/ccffcc/333333?text=Зефир+ванильный" alt="Ванильный зефир">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Зефир "Ванильное облако"</h3>
+                        <p class="product-desc">Воздушный, на агар-агаре, 250г</p>
+                        <div class="product-price">
+                            <span class="current-price">380 ₽</span>
+                        </div>
+                        <button class="add-to-cart" data-id="2">
+                            <i class="fas fa-cart-plus"></i> В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/ffcc99/333333?text=Печенье+овсяное" alt="Овсяное печенье">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Печенье "Овсяное с клюквой"</h3>
+                        <p class="product-desc">С цельнозерновой овсянкой, 300г</p>
+                        <div class="product-price">
+                            <span class="current-price">320 ₽</span>
+                        </div>
+                        <button class="add-to-cart" data-id="3">
+                            <i class="fas fa-cart-plus"></i> В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Товар 4 -->
+                <div class="product-card">
+                    <div class="product-badge sale">-20%</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/ccccff/333333?text=Шоколад+молочный" alt="Молочный шоколад">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Шоколад "Молочный с фундуком"</h3>
+                        <p class="product-desc">Бельгийский шоколад, плитка 100г</p>
+                        <div class="product-price">
+                            <span class="current-price">280 ₽</span>
+                            <span class="old-price">350 ₽</span>
+                        </div>
+                        <button class="add-to-cart" data-id="4">
+                            <i class="fas fa-cart-plus"></i> В корзину
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>100% натурально</h3>
+                    <p>Только натуральные ингредиенты, без консервантов и искусственных добавок</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставка по Москве за 24 часа, по России — 2-5 дней</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Ручная работа</h3>
+                    <p>Каждая сладость приготовлена с любовью нашими кондитерами</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Подарочные наборы</h3>
+                    <p>Соберите уникальный набор по вашему вкусу и бюджету</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-candy-cane"></i>
+                        <span class="logo-highlight">sweetdelights</span></span>
+                    </div>
+                    <p class="footer-text">Натуральные сладости ручной работы. Доставляем радость с 2022 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="#">Мармелад</a></li>
+                        <li><a href="#">Зефир</a></li>
+                        <li><a href="#">Печенье</a></li>
+                        <li><a href="#">Шоколад</a></li>
+                        <li><a href="#">Подарочные наборы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Компания</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Блог</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +7 (999) 497-89-99</li>
+                        <li><i class="fas fa-envelope"></i> info@sweetdelights.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. вкусности, 16</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 8:00-20:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sweetmaksim. Все права защищены.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-mir"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Корзина (модальное окно) -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h3><i class="fas fa-shopping-cart"></i> Ваша корзина</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-modal-body">
+                <div class="cart-empty">
+                    <i class="fas fa-shopping-basket"></i>
+                    <p>Ваша корзина пуста</p>
+                </div>
+                <div class="cart-items">
+                    <!-- Товары будут добавляться динамически -->
+                </div>
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span class="total-price">0 ₽</span>
+                </div>
+                <button class="btn btn-primary checkout-btn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+<div class="background-elements">
+    <!-- Плавающие конфетки -->
+    <div class="floating-candy candy-1">🍬</div>
+    <div class="floating-candy candy-2">🍭</div>
+    <div class="floating-candy candy-3">🍫</div>
+    <div class="floating-candy candy-4">🧁</div>
+    <div class="floating-candy candy-5">🍪</div>
+    
+    <!-- Пузыри -->
+    <div class="bubble bubble-1"></div>
+    <div class="bubble bubble-2"></div>
+    <div class="bubble bubble-3"></div>
+    <div class="bubble bubble-4"></div>
+    <div class="bubble bubble-5"></div>
+</div>
+    <script src="script.js"></script>
+    
+</body>
+</div>
+</html>
